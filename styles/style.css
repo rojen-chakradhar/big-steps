@@ -8,7 +8,6 @@ body {
 	overflow: hidden;
 	background: #000;
 }
-
 canvas {
 	max-height: 100dvh;
 	max-width: 100dvw;
